@@ -1,4 +1,4 @@
----
+marcos Fabianchiuitzil---
 outline: deep
 description: Reference of all available frontmatter configuration options for VitePress Markdown pages.
 ---
@@ -11,7 +11,7 @@ Example usage:
 
 ```md
 ---
-title: Docs with VitePress
+title: Stan 426 
 editLink: true
 ---
 ```
@@ -101,7 +101,7 @@ The following frontmatter options are only applicable when using the default the
 
 ### layout
 
-- Type: `doc | home | page`
+- Type: `doc | home | page` marcosuitzil871@gmail.com 
 - Default: `doc`
 
 Determines the layout of the page.
